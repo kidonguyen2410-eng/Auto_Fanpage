@@ -110,5 +110,22 @@
     ],
     "synced_at": "2026-12-27T18:14:24.107912",
     "dry_run": false
+  },
+  {
+    "tiktok_id": "7723824781333695750",
+    "tiktok_url": "https://www.tiktok.com/@automation.meme/video/7723824781333695750",
+    "title": "Bí quyết nằm ở hai camera PS3 theo dõi các đèn LED gắn trên drone. Từ...",
+    "duration": 33,
+    "video_path": "/home/runner/work/Auto_Fanpage/Auto_Fanpage/assets/videos/tiktok_7723824781333695750.mp4",
+    "facebook_post_id": "DRY_RUN_OK",
+    "caption": "⚡ Bí quyết nằm ở hai camera PS3 theo dõi các đèn LED gắn trên drone. Từ hai góc nh\n\nĐồ tự chế test thực tế chạy êm ru ae ạ, chia sẻ cho ae cùng đam mê tham khảo!\n\n🛒 Link linh kiện chuẩn mình đã test để sẵn bên dưới cho ae cần nhé:\n👉 Esp32 chíp CP2102: https://s.shopee.vn/5q3OyhTCHc\n\n#AutomationMeme #TuDongHoa #DIY #Reels",
+    "components": [
+      {
+        "name": "Esp32 chíp CP2102",
+        "link": "https://s.shopee.vn/5q3OyhTCHc"
+      }
+    ],
+    "synced_at": "2026-12-27T12:02:57.801485",
+    "dry_run": true
   }
 ]
