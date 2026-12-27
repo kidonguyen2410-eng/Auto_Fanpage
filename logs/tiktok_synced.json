@@ -127,5 +127,26 @@
     ],
     "synced_at": "2026-12-27T12:02:57.801485",
     "dry_run": true
+  },
+  {
+    "tiktok_id": "7723824781333695750",
+    "tiktok_url": "https://www.tiktok.com/@automation.meme/video/7723824781333695750",
+    "title": "Bí quyết nằm ở hai camera PS3 theo dõi các đèn LED gắn trên drone. Từ...",
+    "duration": 33,
+    "video_path": "/home/runner/work/Auto_Fanpage/Auto_Fanpage/assets/videos/tiktok_7723824781333695750.mp4",
+    "facebook_post_id": "1656310253207072",
+    "caption": "Hai camera PS3 + LED, drone bay trong không gian 3D 🚀\n\nMình dùng ESP32 nhận video từ 2 camera, tính vị trí LED trong 3D chỉ trong vài ms. Kết hợp STM32F405 mạnh mẽ, độ trễ gần như không đáng kể, giúp drone tự ổn định siêu chuẩn.\n\n🛒 Xem ngay 2 linh kiện mình đã test dưới đây, ae chạy thử nhé!\n👉 Esp32 chíp CP2102: https://s.shopee.vn/5q3OyhTCHc\n👉 STM32F405RGT6: https://s.shopee.vn/BQd2x1bPt\n\n#DroneDIY #AutomationMeme #DIY #TuDongHoa #TechFun",
+    "components": [
+      {
+        "name": "Esp32 chíp CP2102",
+        "link": "https://s.shopee.vn/5q3OyhTCHc"
+      },
+      {
+        "name": "STM32F405RGT6",
+        "link": "https://s.shopee.vn/BQd2x1bPt"
+      }
+    ],
+    "synced_at": "2026-12-27T12:52:35.608447",
+    "dry_run": false
   }
 ]
