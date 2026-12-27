@@ -1,0 +1,22 @@
+{
+  "tiktok": {
+    "username": "automation.meme",
+    "channel_id": "MS4wLjABAAAAL_q4D_Fs_9DZd8cDy0WbfahcYhu_em1jNsWoQahswAQhQ6aYdcAhYc9DbUqLLnmt",
+    "channel_url": "https://www.tiktok.com/@automation.meme",
+    "max_scan_videos": 30,
+    "pick_order": "newest"
+  },
+  "affiliate": {
+    "google_sheet_csv_url": "https://docs.google.com/spreadsheets/d/11BzW_jLDVA_KeZDvM0AM-dr1eI3zcbAdc7hILggS1Fo/export?format=csv&gid=0",
+    "min_links": 1,
+    "max_links": 2,
+    "only_shopee": true
+  },
+  "reels": {
+    "max_reels_duration_sec": 90,
+    "video_storage_dir": "assets/videos",
+    "post_times": [
+      "19:30"
+    ]
+  }
+}

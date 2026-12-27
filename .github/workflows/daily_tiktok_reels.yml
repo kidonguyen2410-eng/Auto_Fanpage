@@ -1,0 +1,58 @@
+name: Auto TikTok to Facebook Reels (19:30 VN)
+
+on:
+  schedule:
+    # 12:30 UTC = 19:30 giờ Việt Nam (UTC+7) mỗi tối
+    - cron: "30 12 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Chạy thử (true = chỉ test không đăng thật, false = đăng thật)"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+
+permissions:
+  contents: write
+
+jobs:
+  sync-tiktok-to-reels:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run TikTok to Facebook Reels sync
+        env:
+          FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
+          FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: |
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            python scripts/tiktok_manager.py --auto
+          else
+            python scripts/tiktok_manager.py --auto --live
+          fi
+
+      - name: Save posted video log to repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f logs/tiktok_synced.json config/components_catalog.json
+          git diff --staged --quiet || git commit -m "chore: update tiktok_synced log [skip ci]"
+          git push

@@ -1,0 +1,44 @@
+{
+  "brand": {
+    "name": "Automation Meme",
+    "industry": "tự động hóa, UAV, drone, công nghệ kỹ thuật",
+    "target_audience": "kỹ sư, sinh viên kỹ thuật, người yêu thích drone và automation, 18-35 tuổi",
+    "content_types": [
+      "kiến thức kỹ thuật tự động hóa",
+      "ứng dụng UAV/drone thực tế",
+      "tin tức công nghệ mới",
+      "tips & tricks lập trình tự động",
+      "case study dự án thực tế",
+      "so sánh thiết bị drone"
+    ],
+    "image_style": "futuristic technology, industrial drone photography, dark background with blue/cyan accent lights, engineering aesthetic, high-tech, professional",
+    "caption_tone": "chuyên nghiệp nhưng dễ hiểu, truyền cảm hứng, chia sẻ kiến thức thực tế, ngắn gọn súc tích",
+    "language": "vi",
+    "blocked_words": [
+      "mua ngay",
+      "giá rẻ nhất",
+      "100% đảm bảo",
+      "click vào đây ngay"
+    ]
+  },
+  "posting": {
+    "posts_per_day": 2,
+    "post_times_utc_plus7": [
+      "07:30",
+      "19:00"
+    ],
+    "min_caption_words": 40,
+    "max_caption_words": 180,
+    "hashtag_count": 8
+  },
+  "facebook": {
+    "page_id": "981637255043527",
+    "page_name": "Automation Meme"
+  },
+  "image": {
+    "provider": "pollinations",
+    "width": 1024,
+    "height": 1024,
+    "model": "flux"
+  }
+}

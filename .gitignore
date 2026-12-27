@@ -1,0 +1,11 @@
+.env
+config/facebook_page.json
+config/google_service_account.json
+logs/*
+!logs/tiktok_synced.json
+assets/generated/
+assets/videos/
+__pycache__/
+*.pyc
+.venv/
+venv/

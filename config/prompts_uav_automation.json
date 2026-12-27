@@ -1,0 +1,37 @@
+{
+  "system_context": "Bạn là chuyên gia content marketing cho Fanpage về tự động hóa (automation) và UAV/drone. Đối tượng độc giả là kỹ sư, sinh viên kỹ thuật và người đam mê công nghệ. Mục tiêu: chia sẻ kiến thức thực tế, truyền cảm hứng, xây dựng cộng đồng tech.",
+
+  "topic_bank": [
+    "Drone mapping ứng dụng trong nông nghiệp chính xác",
+    "PID controller là gì và cách tinh chỉnh",
+    "So sánh flight controller: Pixhawk vs ArduPilot vs PX4",
+    "Ứng dụng ROS2 trong điều khiển UAV tự động",
+    "LIDAR vs Camera depth — cảm biến nào tốt hơn cho drone",
+    "Tự động hóa nhà máy với PLC Siemens S7-1200",
+    "Computer vision với drone: phát hiện vật thể thời gian thực",
+    "Mission planning với QGroundControl và Mission Planner",
+    "Drone delivery — thực tế triển khai ở Việt Nam",
+    "SLAM là gì — bản đồ hóa đồng thời và định vị",
+    "Failsafe trong UAV — cơ chế an toàn quan trọng nhất",
+    "Waypoint navigation — lập trình bay tự động"
+  ],
+
+  "prompt_analyze_topic": "Bạn là content strategist cho Fanpage UAV & Automation.\nĐối tượng: {target_audience}\nChủ đề hôm nay: \"{topic}\"\n\nĐề xuất 3 góc tiếp cận bài đăng Facebook khác nhau cho chủ đề này.\nMỗi góc gồm: angle (cách tiếp cận), message (thông điệp chính 1 câu), emotion (cảm xúc muốn gợi: tò mò / cảm hứng / thực dụng / wow-factor).\n\nTrả về JSON:\n{\n  \"ideas\": [\n    {\"angle\": \"...\", \"message\": \"...\", \"emotion\": \"...\"}\n  ],\n  \"recommended_index\": 0\n}",
+
+  "prompt_write_caption": "Bạn là copywriter cho Fanpage kỹ thuật UAV & Automation.\nTông giọng: {caption_tone}\n\nViết caption Facebook cho bài đăng:\n- Chủ đề: {topic}\n- Góc tiếp cận: {angle}\n- Thông điệp: {message}\n- Cảm xúc mục tiêu: {emotion}\n\nQuy tắc:\n1. Dòng 1: câu hook gây tò mò hoặc đặt câu hỏi (không quá 12 từ)\n2. Dòng 2-4: giải thích ngắn, thực tế, có số liệu hoặc ví dụ cụ thể nếu có\n3. Dòng 5: CTA phù hợp (\"Comment kinh nghiệm của bạn\", \"Save lại để đọc sau\", \"Tag người cần biết\")\n4. Hashtag: {hashtag_count} hashtag tiếng Anh + Việt mix\n5. KHÔNG dùng ngôn ngữ bán hàng\n\nHashtag gợi ý (chọn phù hợp):\n#UAV #Drone #Automation #TựĐộngHóa #RoboticVietnam #DroneVietnam #KỹThuật #Engineering #PLC #ArduPilot #FlightController #TechVietnam\n\nTrả về JSON:\n{\n  \"caption\": \"...\",\n  \"hashtags\": [\"#tag1\", ...],\n  \"hook\": \"câu hook dòng đầu\"\n}",
+
+  "prompt_image_prompt": "Tạo image prompt tiếng Anh cho Flux AI image generation.\nChủ đề bài đăng: {topic}\nGóc tiếp cận: {angle}\nPhong cách ảnh của page: {image_style}\n\nYêu cầu ảnh:\n- Thể hiện rõ chủ đề kỹ thuật (drone, robot, automation equipment...)\n- Không có chữ/text trong ảnh\n- Phong cách: professional tech photography hoặc futuristic digital art\n- Ánh sáng dramatic, màu sắc công nghệ (xanh dương, cyan, xanh lá neon)\n- Tỷ lệ 1:1 cho Facebook feed\n\nTrả về JSON:\n{\n  \"image_prompt\": \"chi tiết prompt tiếng Anh, mô tả cụ thể cảnh, góc máy, ánh sáng, màu sắc\",\n  \"negative_prompt\": \"text, watermark, logo, blurry, low quality, cartoon\",\n  \"style_tags\": [\"photorealistic\", \"8k\", \"dramatic lighting\"]\n}",
+
+  "caption_examples": [
+    {
+      "topic": "PID controller",
+      "caption": "Drone của bạn rung lắc khi hover? Thủ phạm thường là PID chưa tune.\n\nPID = Proportional + Integral + Derivative — 3 thông số kiểm soát cách drone phản ứng với sai lệch. P quá cao → dao động. I quá thấp → drift. D quá cao → nhiễu.\n\nCách tune nhanh: tăng P đến khi rung → giảm 30% → chỉnh I → cuối cùng mới D.\n\nBạn đang dùng flight controller nào? Comment bên dưới!",
+      "hashtags": ["#PID #DroneSetup #FlightController #UAV #TựĐộngHóa #DroneVietnam #ArduPilot #KỹThuậtDrone"]
+    },
+    {
+      "topic": "Drone nông nghiệp",
+      "caption": "1 drone phun thuốc thay được 15-20 nhân công mỗi ngày.\n\nKhông chỉ tiết kiệm chi phí — drone mapping còn giúp phát hiện sâu bệnh sớm hơn mắt thường 2-3 tuần nhờ camera đa phổ (multispectral).\n\nViệt Nam hiện có khoảng 4.000 drone nông nghiệp đang hoạt động. Con số này sẽ x10 trong 5 năm tới.\n\nSave bài này nếu bạn đang nghiên cứu ứng dụng UAV trong nông nghiệp!",
+      "hashtags": ["#DroneNôngNghiệp #PrecisionAgriculture #UAV #AgriTech #DroneVietnam #Automation #SmartFarming #TechVietnam"]
+    }
+  ]
+}

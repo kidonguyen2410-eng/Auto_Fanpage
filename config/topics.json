@@ -1,0 +1,128 @@
+[
+  {
+    "id": 1,
+    "topic": "PID controller và cách tune drone cho người mới",
+    "status": "posted",
+    "scheduled_time": "2026-04-23T03:40:49.408610",
+    "post_id": "981637255043527_122101643690690504"
+  },
+  {
+    "id": 2,
+    "topic": "Ứng dụng drone trong nông nghiệp chính xác tại Việt Nam",
+    "status": "posted",
+    "scheduled_time": "2026-04-23T03:44:39.711780",
+    "post_id": "981637255043527_122101644332690504"
+  },
+  {
+    "id": 3,
+    "topic": "So sánh flight controller: Pixhawk vs ArduPilot vs PX4",
+    "status": "pending",
+    "scheduled_time": null,
+    "post_id": null
+  },
+  {
+    "id": 4,
+    "topic": "SLAM là gì và tại sao drone tự hành cần nó",
+    "status": "posted",
+    "scheduled_time": "2026-04-23T03:51:50.082890",
+    "post_id": "981637255043527_122101645268690504"
+  },
+  {
+    "id": 5,
+    "topic": "Top 5 lỗi người mới hay gặp khi lắp ráp drone tự chế",
+    "status": "pending",
+    "scheduled_time": null,
+    "post_id": null
+  },
+  {
+    "id": 6,
+    "topic": "ROS2 và tương lai của robot tự hành tại Việt Nam",
+    "status": "posted",
+    "scheduled_time": "2026-04-23T03:55:16.758706",
+    "post_id": "981637255043527_122101646012690504"
+  },
+  {
+    "id": 7,
+    "topic": "Mission Planning với QGroundControl — hướng dẫn từ A đến Z",
+    "status": "posted",
+    "scheduled_time": "2026-04-24T12:11:23.342158",
+    "post_id": "981637255043527_122102151416690504"
+  },
+  {
+    "id": 8,
+    "topic": "Failsafe trong UAV — cơ chế an toàn không thể bỏ qua",
+    "status": "posted",
+    "scheduled_time": "2026-04-24T12:17:18.703879",
+    "post_id": "981637255043527_122102152706690504"
+  },
+  {
+    "id": 9,
+    "topic": "Lập trình PLC từ cơ bản đến nâng cao – roadmap cho người mới",
+    "status": "posted",
+    "scheduled_time": "2026-04-25T23:51:18.962676",
+    "post_id": "981637255043527_122102394362690504"
+  },
+  {
+    "id": 10,
+    "topic": "So sánh Siemens vs Allen-Bradley: chọn PLC nào cho dự án?",
+    "status": "pending",
+    "scheduled_time": null,
+    "post_id": null
+  },
+  {
+    "id": 11,
+    "topic": "Robot công nghiệp: cấu tạo, nguyên lý và ứng dụng thực tế",
+    "status": "pending",
+    "scheduled_time": null,
+    "post_id": null
+  },
+  {
+    "id": 12,
+    "topic": "SCADA là gì? Cách xây dựng hệ thống giám sát hiệu quả",
+    "status": "pending",
+    "scheduled_time": null,
+    "post_id": null
+  },
+  {
+    "id": 13,
+    "topic": "Industrial IoT (IIoT) và tương lai nhà máy thông minh",
+    "status": "pending",
+    "scheduled_time": null,
+    "post_id": null
+  },
+  {
+    "id": 14,
+    "topic": "HMI design: cách thiết kế giao diện vận hành tối ưu cho kỹ sư",
+    "status": "pending",
+    "scheduled_time": null,
+    "post_id": null
+  },
+  {
+    "id": 15,
+    "topic": "Tích hợp AI vào hệ thống tự động hóa – hype hay thực tế?",
+    "status": "pending",
+    "scheduled_time": null,
+    "post_id": null
+  },
+  {
+    "id": 16,
+    "topic": "Motion Control trong tự động hóa – từ servo đến stepper",
+    "status": "pending",
+    "scheduled_time": null,
+    "post_id": null
+  },
+  {
+    "id": 17,
+    "topic": "Digital Twin trong sản xuất: mô phỏng để tối ưu hệ thống",
+    "status": "pending",
+    "scheduled_time": null,
+    "post_id": null
+  },
+  {
+    "id": 18,
+    "topic": "Lỗi phổ biến khi triển khai hệ thống PLC và cách tránh",
+    "status": "pending",
+    "scheduled_time": null,
+    "post_id": null
+  }
+]
