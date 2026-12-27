@@ -2,8 +2,8 @@ name: Auto TikTok to Facebook Reels (19:30 VN)
 
 on:
   schedule:
-    # 12:30 UTC = 19:30 giờ Việt Nam (UTC+7) mỗi tối
-    - cron: "30 12 * * *"
+    # 12:23 UTC = 19:23 giờ Việt Nam (UTC+7) mỗi tối (dùng phút lẻ để né tắc nghẽn GitHub lúc :30, bài lên sát ~19:30)
+    - cron: "23 12 * * *"
   workflow_dispatch:
     inputs:
       dry_run:

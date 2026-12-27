@@ -533,7 +533,9 @@ if __name__ == "__main__":
     if "--list" in args:
         list_channel_status()
     elif "--auto" in args or not any(a.startswith("http") for a in args):
-        run_auto_next(dry_run=not is_live, order=order)
+        ok = run_auto_next(dry_run=not is_live, order=order)
+        sys.exit(0 if ok else 1)
     else:
         url = next(a for a in args if a.startswith("http"))
-        run_sync(tiktok_url=url, dry_run=not is_live)
+        ok = run_sync(tiktok_url=url, dry_run=not is_live)
+        sys.exit(0 if ok else 1)
