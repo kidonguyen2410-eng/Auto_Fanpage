@@ -423,24 +423,71 @@ def publish_to_facebook(video_path: str, caption: str, duration: int = 0, dry_ru
         return str(video_id)
 
     else:
-        # Video dài hơn 90s -> đăng dạng Page Video bình thường
-        print(f"  - Đang upload Page Video ({file_size // 1024} KB)...")
-        with open(video_path, "rb") as f:
-            res = requests.post(
-                f"https://graph-video.facebook.com/v19.0/{PAGE_ID}/videos",
-                data={
-                    "description": caption,
-                    "access_token": PAGE_TOKEN
-                },
-                files={"source": f},
-                timeout=240
-            ).json()
+        # Video dài hơn 90s -> dùng Resumable (Chunked) Upload lên Page Video để không bị lỗi file lớn
+        video_url = f"https://graph-video.facebook.com/v19.0/{PAGE_ID}/videos"
+        print(f"  - Khởi tạo Resumable Upload cho Page Video ({file_size // 1024} KB)...")
+        start_res = requests.post(
+            video_url,
+            data={
+                "upload_phase": "start",
+                "file_size": str(file_size),
+                "access_token": PAGE_TOKEN,
+            },
+            timeout=60,
+        ).json()
 
-        if "error" in res:
-            print(f"  ✗ Lỗi đăng Video: {res['error'].get('message')}")
+        if "error" in start_res or not start_res.get("upload_session_id"):
+            print(f"  ✗ Lỗi khởi tạo upload Video: {start_res}")
             return None
 
-        video_id = res.get("id")
+        session_id = start_res["upload_session_id"]
+        video_id = start_res.get("video_id")
+        start_offset = int(start_res["start_offset"])
+        end_offset = int(start_res["end_offset"])
+
+        chunk_idx = 0
+        with open(video_path, "rb") as f:
+            while start_offset < end_offset:
+                chunk_idx += 1
+                f.seek(start_offset)
+                chunk = f.read(end_offset - start_offset)
+                pct = int(end_offset * 100 / file_size)
+                print(f"  - Upload phần {chunk_idx} ({pct}%)...")
+                trans_res = requests.post(
+                    video_url,
+                    data={
+                        "upload_phase": "transfer",
+                        "upload_session_id": session_id,
+                        "start_offset": str(start_offset),
+                        "access_token": PAGE_TOKEN,
+                    },
+                    files={"video_file_chunk": ("chunk.mp4", chunk, "video/mp4")},
+                    timeout=180,
+                ).json()
+
+                if "error" in trans_res:
+                    print(f"  ✗ Lỗi transfer phần {chunk_idx}: {trans_res['error'].get('message')}")
+                    return None
+
+                start_offset = int(trans_res["start_offset"])
+                end_offset = int(trans_res["end_offset"])
+
+        print("  - Hoàn tất xuất bản Page Video...")
+        finish_res = requests.post(
+            video_url,
+            data={
+                "upload_phase": "finish",
+                "upload_session_id": session_id,
+                "description": caption,
+                "access_token": PAGE_TOKEN,
+            },
+            timeout=60,
+        ).json()
+
+        if "error" in finish_res or not finish_res.get("success", False):
+            print(f"  ✗ Lỗi xuất bản Video: {finish_res}")
+            return None
+
         print(f"  ✓ ĐĂNG VIDEO THÀNH CÔNG! Video ID: {video_id}")
         return str(video_id)
 
